@@ -30,7 +30,7 @@ namespace Community.PowerToys.Run.Plugin.EdgeFavorite.Tests
             CultureInfo.DefaultThreadCurrentCulture = new CultureInfo("en-US");
         }
 
-        [DataTestMethod]
+        [TestMethod]
         [DataRow("DevOps", "Coding/DevOps", true, "Coding/DevOps/")]
         [DataRow("DevOps", "Coding/DevOps", false, "Coding/DevOps/")]
         public void Assert_Folder_Item_Result_QueryTextDisplay(string name, string path, bool searchTree, string expectedQueryTextDisplay)
@@ -40,7 +40,7 @@ namespace Community.PowerToys.Run.Plugin.EdgeFavorite.Tests
             Assert.AreEqual(expectedQueryTextDisplay, result.QueryTextDisplay);
         }
 
-        [DataTestMethod]
+        [TestMethod]
         [DataRow("GitHub", "https://github.com/", "Coding/GitHub", true, "Coding/GitHub")]
         [DataRow("GitHub", "https://github.com/", "Coding/GitHub", false, "GitHub")]
         public void Assert_Url_Item_Result_QueryTextDisplay(string name, string url, string path, bool searchTree, string expectedQueryTextDisplay)
@@ -50,7 +50,7 @@ namespace Community.PowerToys.Run.Plugin.EdgeFavorite.Tests
             Assert.AreEqual(expectedQueryTextDisplay, result.QueryTextDisplay);
         }
 
-        [DataTestMethod]
+        [TestMethod]
         [DataRow("GitHub", "https://github.com/", "Coding/GitHub", true, "Favorite: Coding/GitHub - Default")]
         [DataRow("GitHub", "https://github.com/", "Coding/GitHub", false, "Favorite: Coding/GitHub")]
         public void Assert_Url_Item_Result_SubTitle(string name, string url, string path, bool showProfileName, string expectedSubTitle)
@@ -60,7 +60,7 @@ namespace Community.PowerToys.Run.Plugin.EdgeFavorite.Tests
             Assert.AreEqual(expectedSubTitle, result.SubTitle);
         }
 
-        [DataTestMethod]
+        [TestMethod]
         [DataRow("GitHub", "Coding/GitHub", true, "Folder: Coding/GitHub - Default")]
         [DataRow("GitHub", "Coding/GitHub", false, "Folder: Coding/GitHub")]
         public void Assert_Folder_Item_Result_SubTitle(string name, string path, bool showProfileName, string expectedSubTitle)

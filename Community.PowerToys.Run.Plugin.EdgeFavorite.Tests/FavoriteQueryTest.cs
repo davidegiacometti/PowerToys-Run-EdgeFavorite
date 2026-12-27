@@ -41,7 +41,7 @@ namespace Community.PowerToys.Run.Plugin.EdgeFavorite.Tests
             Assert.AreEqual(19, result.Count());
         }
 
-        [DataTestMethod]
+        [TestMethod]
         [DataRow("", 5)]
         [DataRow("/", 0)]
         [DataRow("S", 2)]

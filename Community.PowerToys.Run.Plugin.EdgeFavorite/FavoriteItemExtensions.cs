@@ -144,7 +144,7 @@ namespace Community.PowerToys.Run.Plugin.EdgeFavorite
                         {
                             try
                             {
-                                Clipboard.SetText(item.Url);
+                                Clipboard.SetText(item.Url!);
                             }
                             catch (Exception ex)
                             {
